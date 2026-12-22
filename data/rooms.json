@@ -1,16 +1,16 @@
 {
  "sample": false,
  "source": "Penn State map (map.psu.edu)",
- "generated": "12/21/2026 8:20 AM EST",
+ "generated": "12/22/2026 7:50 AM EST",
  "days": [
-  "mon"
+  "tue"
  ],
  "buildings": [
   {
    "id": "ag-engineering",
    "name": "Ag Engineering",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -20,52 +20,52 @@
      "name": "113",
      "url": "https://map.psu.edu/?id=1134#!m/11341208",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "115",
      "url": "https://map.psu.edu/?id=1134#!m/11341209",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "121",
      "url": "https://map.psu.edu/?id=1134#!m/11341210",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "261",
      "url": "https://map.psu.edu/?id=1134#!m/11341211",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -74,7 +74,7 @@
    "id": "ag-science-industries",
    "name": "Ag Science & Industries",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -84,91 +84,91 @@
      "name": "011",
      "url": "https://map.psu.edu/?id=1134#!m/11341212",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "016",
      "url": "https://map.psu.edu/?id=1134#!m/11341213",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "101",
      "url": "https://map.psu.edu/?id=1134#!m/11341214",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "106",
      "url": "https://map.psu.edu/?id=1134#!m/11341215",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "107",
      "url": "https://map.psu.edu/?id=1134#!m/11341216",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "110",
      "url": "https://map.psu.edu/?id=1134#!m/11341217",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "324",
      "url": "https://map.psu.edu/?id=1134#!m/11341218",
      "hours": {
-      "mon": [
+      "tue": [
        "07:30",
        "21:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -177,7 +177,7 @@
    "id": "althouse-lab",
    "name": "Althouse Lab",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "21:00"
     ]
@@ -187,13 +187,13 @@
      "name": "101",
      "url": "https://map.psu.edu/?id=1134#!m/11341308",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "21:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -202,7 +202,7 @@
    "id": "animal-veterinary-and-biomedical-science-bldg",
    "name": "Animal, Veterinary, and Biomedical Science Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "21:00"
     ]
@@ -212,13 +212,13 @@
      "name": "102",
      "url": "https://map.psu.edu/?id=1134#!m/11341219",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "21:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -227,7 +227,7 @@
    "id": "animal-veterinary-and-biomedical-sciences",
    "name": "Animal, Veterinary, and Biomedical Sciences",
    "hours": {
-    "mon": [
+    "tue": [
      "08:00",
      "17:00"
     ]
@@ -237,13 +237,13 @@
      "name": "106",
      "url": "https://map.psu.edu/?id=1134#!m/11341220",
      "hours": {
-      "mon": [
+      "tue": [
        "08:00",
        "17:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -252,7 +252,7 @@
    "id": "armsby-bldg",
    "name": "Armsby Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -262,13 +262,13 @@
      "name": "215",
      "url": "https://map.psu.edu/?id=1134#!m/11341178",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -277,17 +277,17 @@
    "id": "barron-innovation-hub",
    "name": "Barron Innovation Hub",
    "hours": {
-    "mon": null
+    "tue": null
    },
    "rooms": [
     {
      "name": "113",
      "url": "https://map.psu.edu/?id=1134#!m/11341168",
      "hours": {
-      "mon": null
+      "tue": null
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -296,7 +296,7 @@
    "id": "benkovic-bldg",
    "name": "Benkovic Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "18:00"
     ]
@@ -306,13 +306,13 @@
      "name": "102",
      "url": "https://map.psu.edu/?id=1134#!m/11341167",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -321,7 +321,7 @@
    "id": "biobehavioral-health-b",
    "name": "Biobehavioral Health B",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -331,39 +331,39 @@
      "name": "022",
      "url": "https://map.psu.edu/?id=1134#!m/11341379",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "103",
      "url": "https://map.psu.edu/?id=1134#!m/11341380",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "104",
      "url": "https://map.psu.edu/?id=1134#!m/11341381",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -372,7 +372,7 @@
    "id": "borland-bldg",
    "name": "Borland Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -382,91 +382,91 @@
      "name": "110",
      "url": "https://map.psu.edu/?id=1134#!m/11341181",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "111",
      "url": "https://map.psu.edu/?id=1134#!m/11341182",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "112",
      "url": "https://map.psu.edu/?id=1134#!m/11341183",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "116",
      "url": "https://map.psu.edu/?id=1134#!m/11341184",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "117",
      "url": "https://map.psu.edu/?id=1134#!m/11341185",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "118",
      "url": "https://map.psu.edu/?id=1134#!m/11341186",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "242",
      "url": "https://map.psu.edu/?id=1134#!m/11341187",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -475,7 +475,7 @@
    "id": "boucke-bldg",
    "name": "Boucke Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -485,252 +485,247 @@
      "name": "106",
      "url": "https://map.psu.edu/?id=1134#!m/11341045",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "109",
      "url": "https://map.psu.edu/?id=1134#!m/11341046",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "111",
      "url": "https://map.psu.edu/?id=1134#!m/11341047",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "112",
      "url": "https://map.psu.edu/?id=1134#!m/11341048",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "214",
      "url": "https://map.psu.edu/?id=1134#!m/11341049",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "215",
      "url": "https://map.psu.edu/?id=1134#!m/11341050",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "216",
      "url": "https://map.psu.edu/?id=1134#!m/11341051",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "301",
      "url": "https://map.psu.edu/?id=1134#!m/11341052",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "302",
      "url": "https://map.psu.edu/?id=1134#!m/11341053",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "304",
      "url": "https://map.psu.edu/?id=1134#!m/11341054",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "306",
      "url": "https://map.psu.edu/?id=1134#!m/11341055",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "307",
      "url": "https://map.psu.edu/?id=1134#!m/11341056",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "308",
      "url": "https://map.psu.edu/?id=1134#!m/11341057",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "309",
      "url": "https://map.psu.edu/?id=1134#!m/11341058",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": [
-       [
-        "17:00",
-        "19:30"
-       ]
-      ]
+      "tue": []
      }
     },
     {
      "name": "311",
      "url": "https://map.psu.edu/?id=1134#!m/11341059",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "312",
      "url": "https://map.psu.edu/?id=1134#!m/11341060",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "317",
      "url": "https://map.psu.edu/?id=1134#!m/11341061",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "322",
      "url": "https://map.psu.edu/?id=1134#!m/11341062",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "323",
      "url": "https://map.psu.edu/?id=1134#!m/11341063",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -739,7 +734,7 @@
    "id": "buckhout-lab",
    "name": "Buckhout Lab",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "19:00"
     ]
@@ -749,26 +744,26 @@
      "name": "112",
      "url": "https://map.psu.edu/?id=1134#!m/11341179",
      "hours": {
-      "mon": [
+      "tue": [
        "07:30",
        "19:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "213",
      "url": "https://map.psu.edu/?id=1134#!m/11341180",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -777,7 +772,7 @@
    "id": "burrowes-bldg",
    "name": "Burrowes Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "18:00"
     ]
@@ -787,26 +782,26 @@
      "name": "025",
      "url": "https://map.psu.edu/?id=1134#!m/11341336",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "026",
      "url": "https://map.psu.edu/?id=1134#!m/11341337",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -815,7 +810,7 @@
    "id": "business-bldg",
    "name": "Business Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -825,260 +820,260 @@
      "name": "002",
      "url": "https://map.psu.edu/?id=1134#!m/11341093",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "003",
      "url": "https://map.psu.edu/?id=1134#!m/11341094",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "004",
      "url": "https://map.psu.edu/?id=1134#!m/11341095",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "005",
      "url": "https://map.psu.edu/?id=1134#!m/11341096",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "006",
      "url": "https://map.psu.edu/?id=1134#!m/11341097",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "007",
      "url": "https://map.psu.edu/?id=1134#!m/11341098",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "008",
      "url": "https://map.psu.edu/?id=1134#!m/11341099",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "009",
      "url": "https://map.psu.edu/?id=1134#!m/11341100",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "010",
      "url": "https://map.psu.edu/?id=1134#!m/11341101",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "102",
      "url": "https://map.psu.edu/?id=1134#!m/11341102",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "103",
      "url": "https://map.psu.edu/?id=1134#!m/11341103",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "104",
      "url": "https://map.psu.edu/?id=1134#!m/11341104",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "105",
      "url": "https://map.psu.edu/?id=1134#!m/11341105",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "106",
      "url": "https://map.psu.edu/?id=1134#!m/11341106",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "107",
      "url": "https://map.psu.edu/?id=1134#!m/11341107",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "108",
      "url": "https://map.psu.edu/?id=1134#!m/11341108",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "110",
      "url": "https://map.psu.edu/?id=1134#!m/11341109",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "206",
      "url": "https://map.psu.edu/?id=1134#!m/11341110",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "208",
      "url": "https://map.psu.edu/?id=1134#!m/11341111",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "215",
      "url": "https://map.psu.edu/?id=1134#!m/11341112",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -1087,7 +1082,7 @@
    "id": "carnegie-bldg",
    "name": "Carnegie Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -1097,13 +1092,13 @@
      "name": "113",
      "url": "https://map.psu.edu/?id=1134#!m/11341396",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -1112,7 +1107,7 @@
    "id": "carpenter-bldg",
    "name": "Carpenter Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -1122,26 +1117,26 @@
      "name": "107",
      "url": "https://map.psu.edu/?id=1134#!m/11341312",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "202",
      "url": "https://map.psu.edu/?id=1134#!m/11341313",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -1150,7 +1145,7 @@
    "id": "cedar-building",
    "name": "CEDAR Building",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -1160,26 +1155,26 @@
      "name": "124",
      "url": "https://map.psu.edu/?id=1134#!m/11341359",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "134",
      "url": "https://map.psu.edu/?id=1134#!m/11341360",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -1188,7 +1183,7 @@
    "id": "chambers-bldg",
    "name": "Chambers Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -1198,169 +1193,169 @@
      "name": "101",
      "url": "https://map.psu.edu/?id=1134#!m/11341338",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "104",
      "url": "https://map.psu.edu/?id=1134#!m/11341339",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "105",
      "url": "https://map.psu.edu/?id=1134#!m/11341340",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "106",
      "url": "https://map.psu.edu/?id=1134#!m/11341341",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "107",
      "url": "https://map.psu.edu/?id=1134#!m/11341342",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "108",
      "url": "https://map.psu.edu/?id=1134#!m/11341343",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "111",
      "url": "https://map.psu.edu/?id=1134#!m/11341344",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "112",
      "url": "https://map.psu.edu/?id=1134#!m/11341345",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "113A",
      "url": "https://map.psu.edu/?id=1134#!m/11341346",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "205",
      "url": "https://map.psu.edu/?id=1134#!m/11341347",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "208",
      "url": "https://map.psu.edu/?id=1134#!m/11341348",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "209",
      "url": "https://map.psu.edu/?id=1134#!m/11341349",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "210",
      "url": "https://map.psu.edu/?id=1134#!m/11341350",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -1369,7 +1364,7 @@
    "id": "chemical-and-biomedical-engineering-bldg",
    "name": "Chemical and Biomedical Engineering Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -1379,44 +1374,39 @@
      "name": "001",
      "url": "https://map.psu.edu/?id=1134#!m/11341304",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "109",
      "url": "https://map.psu.edu/?id=1134#!m/11341305",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "113",
      "url": "https://map.psu.edu/?id=1134#!m/11341306",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": [
-       [
-        "17:15",
-        "19:00"
-       ]
-      ]
+      "tue": []
      }
     }
    ]
@@ -1425,7 +1415,7 @@
    "id": "davey-lab",
    "name": "Davey Lab",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -1435,31 +1425,26 @@
      "name": "211",
      "url": "https://map.psu.edu/?id=1134#!m/11341309",
      "hours": {
-      "mon": [
+      "tue": [
        "09:00",
        "22:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "538",
      "url": "https://map.psu.edu/?id=1134#!m/11341310",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": [
-       [
-        "14:00",
-        "15:00"
-       ]
-      ]
+      "tue": []
      }
     }
    ]
@@ -1468,7 +1453,7 @@
    "id": "deike-building",
    "name": "Deike Building",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -1478,91 +1463,91 @@
      "name": "002",
      "url": "https://map.psu.edu/?id=1134#!m/11341318",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "004",
      "url": "https://map.psu.edu/?id=1134#!m/11341319",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "022",
      "url": "https://map.psu.edu/?id=1134#!m/11341320",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "025",
      "url": "https://map.psu.edu/?id=1134#!m/11341321",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "114",
      "url": "https://map.psu.edu/?id=1134#!m/11341322",
      "hours": {
-      "mon": [
+      "tue": [
        "09:00",
        "21:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "337",
      "url": "https://map.psu.edu/?id=1134#!m/11341323",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "341",
      "url": "https://map.psu.edu/?id=1134#!m/11341324",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -1571,7 +1556,7 @@
    "id": "earth-and-eng-sciences",
    "name": "Earth and Eng Sciences",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -1581,70 +1566,65 @@
      "name": "117",
      "url": "https://map.psu.edu/?id=1134#!m/11341114",
      "hours": {
-      "mon": [
+      "tue": [
        "08:00",
        "17:00"
       ]
      },
      "busy": {
-      "mon": [
-       [
-        "15:30",
-        "17:00"
-       ]
-      ]
+      "tue": []
      }
     },
     {
      "name": "118",
      "url": "https://map.psu.edu/?id=1134#!m/11341115",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "119",
      "url": "https://map.psu.edu/?id=1134#!m/11341116",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "120",
      "url": "https://map.psu.edu/?id=1134#!m/11341117",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "121",
      "url": "https://map.psu.edu/?id=1134#!m/11341118",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -1653,7 +1633,7 @@
    "id": "ecore-bldg-west-1",
    "name": "ECoRE Bldg (West 1)",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "22:00"
     ]
@@ -1663,104 +1643,104 @@
      "name": "005",
      "url": "https://map.psu.edu/?id=1134#!m/11341262",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "22:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "028",
      "url": "https://map.psu.edu/?id=1134#!m/11341263",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "22:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "102",
      "url": "https://map.psu.edu/?id=1134#!m/11341264",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "22:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "103",
      "url": "https://map.psu.edu/?id=1134#!m/11341265",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "22:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "202",
      "url": "https://map.psu.edu/?id=1134#!m/11341266",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "22:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "247",
      "url": "https://map.psu.edu/?id=1134#!m/11341267",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "22:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "301",
      "url": "https://map.psu.edu/?id=1134#!m/11341268",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "22:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "401",
      "url": "https://map.psu.edu/?id=1134#!m/11341269",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "22:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -1769,7 +1749,7 @@
    "id": "elec-eng-east",
    "name": "Elec Eng East",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "18:00"
     ]
@@ -1779,39 +1759,39 @@
      "name": "101",
      "url": "https://map.psu.edu/?id=1134#!m/11341272",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "123",
      "url": "https://map.psu.edu/?id=1134#!m/11341273",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "132",
      "url": "https://map.psu.edu/?id=1134#!m/11341274",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -1820,7 +1800,7 @@
    "id": "elec-eng-west",
    "name": "Elec Eng West",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "18:00"
     ]
@@ -1830,130 +1810,130 @@
      "name": "101",
      "url": "https://map.psu.edu/?id=1134#!m/11341236",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "103",
      "url": "https://map.psu.edu/?id=1134#!m/11341237",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "105",
      "url": "https://map.psu.edu/?id=1134#!m/11341238",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "107",
      "url": "https://map.psu.edu/?id=1134#!m/11341239",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "109",
      "url": "https://map.psu.edu/?id=1134#!m/11341240",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "117",
      "url": "https://map.psu.edu/?id=1134#!m/11341241",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "201",
      "url": "https://map.psu.edu/?id=1134#!m/11341242",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "202",
      "url": "https://map.psu.edu/?id=1134#!m/11341243",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "203",
      "url": "https://map.psu.edu/?id=1134#!m/11341244",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "225",
      "url": "https://map.psu.edu/?id=1134#!m/11341245",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -1962,7 +1942,7 @@
    "id": "engineering-design-innovation-building",
    "name": "Engineering Design & Innovation Building",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "22:00"
     ]
@@ -1972,26 +1952,26 @@
      "name": "016",
      "url": "https://map.psu.edu/?id=1134#!m/11341270",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "22:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "017",
      "url": "https://map.psu.edu/?id=1134#!m/11341271",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "22:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -2000,7 +1980,7 @@
    "id": "erickson-food-science",
    "name": "Erickson Food Science",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -2010,13 +1990,13 @@
      "name": "133",
      "url": "https://map.psu.edu/?id=1134#!m/11341188",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -2025,7 +2005,7 @@
    "id": "ferguson-bldg",
    "name": "Ferguson Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -2035,104 +2015,104 @@
      "name": "003",
      "url": "https://map.psu.edu/?id=1134#!m/11341189",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "005",
      "url": "https://map.psu.edu/?id=1134#!m/11341190",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "011",
      "url": "https://map.psu.edu/?id=1134#!m/11341191",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "103",
      "url": "https://map.psu.edu/?id=1134#!m/11341192",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "105",
      "url": "https://map.psu.edu/?id=1134#!m/11341193",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "202",
      "url": "https://map.psu.edu/?id=1134#!m/11341194",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "205",
      "url": "https://map.psu.edu/?id=1134#!m/11341195",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "210",
      "url": "https://map.psu.edu/?id=1134#!m/11341196",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -2141,17 +2121,17 @@
    "id": "ford-bldg",
    "name": "Ford Bldg",
    "hours": {
-    "mon": null
+    "tue": null
    },
    "rooms": [
     {
      "name": "110",
      "url": "https://map.psu.edu/?id=1134#!m/11341087",
      "hours": {
-      "mon": null
+      "tue": null
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -2160,7 +2140,7 @@
    "id": "ford-building",
    "name": "Ford Building",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -2170,65 +2150,65 @@
      "name": "201",
      "url": "https://map.psu.edu/?id=1134#!m/11341088",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "202",
      "url": "https://map.psu.edu/?id=1134#!m/11341089",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "207",
      "url": "https://map.psu.edu/?id=1134#!m/11341090",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "208",
      "url": "https://map.psu.edu/?id=1134#!m/11341091",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "808",
      "url": "https://map.psu.edu/?id=1134#!m/11341092",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -2237,7 +2217,7 @@
    "id": "forest-resources-building",
    "name": "Forest Resources Building",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -2247,104 +2227,104 @@
      "name": "001",
      "url": "https://map.psu.edu/?id=1134#!m/11341200",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "102",
      "url": "https://map.psu.edu/?id=1134#!m/11341201",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "104",
      "url": "https://map.psu.edu/?id=1134#!m/11341202",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "105",
      "url": "https://map.psu.edu/?id=1134#!m/11341203",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "106",
      "url": "https://map.psu.edu/?id=1134#!m/11341204",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "107",
      "url": "https://map.psu.edu/?id=1134#!m/11341205",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "112",
      "url": "https://map.psu.edu/?id=1134#!m/11341206",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "417",
      "url": "https://map.psu.edu/?id=1134#!m/11341207",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -2353,7 +2333,7 @@
    "id": "forum-bldg",
    "name": "Forum Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -2363,52 +2343,52 @@
      "name": "102",
      "url": "https://map.psu.edu/?id=1134#!m/11341402",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "105",
      "url": "https://map.psu.edu/?id=1134#!m/11341403",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "108",
      "url": "https://map.psu.edu/?id=1134#!m/11341404",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "111",
      "url": "https://map.psu.edu/?id=1134#!m/11341405",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -2417,7 +2397,7 @@
    "id": "hallowell-bldg",
    "name": "Hallowell Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "19:00"
     ]
@@ -2427,13 +2407,13 @@
      "name": "211",
      "url": "https://map.psu.edu/?id=1134#!m/11341275",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "19:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -2442,7 +2422,7 @@
    "id": "hammond-bldg",
    "name": "Hammond Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -2452,195 +2432,195 @@
      "name": "206",
      "url": "https://map.psu.edu/?id=1134#!m/11341247",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "207",
      "url": "https://map.psu.edu/?id=1134#!m/11341248",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "209",
      "url": "https://map.psu.edu/?id=1134#!m/11341249",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "212",
      "url": "https://map.psu.edu/?id=1134#!m/11341250",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "214",
      "url": "https://map.psu.edu/?id=1134#!m/11341251",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "215",
      "url": "https://map.psu.edu/?id=1134#!m/11341252",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "217",
      "url": "https://map.psu.edu/?id=1134#!m/11341253",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "219",
      "url": "https://map.psu.edu/?id=1134#!m/11341254",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "220",
      "url": "https://map.psu.edu/?id=1134#!m/11341255",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "221",
      "url": "https://map.psu.edu/?id=1134#!m/11341256",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "304",
      "url": "https://map.psu.edu/?id=1134#!m/11341257",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "305",
      "url": "https://map.psu.edu/?id=1134#!m/11341258",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "306",
      "url": "https://map.psu.edu/?id=1134#!m/11341259",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "307",
      "url": "https://map.psu.edu/?id=1134#!m/11341260",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "308",
      "url": "https://map.psu.edu/?id=1134#!m/11341261",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -2649,7 +2629,7 @@
    "id": "health-and-hum-dev",
    "name": "Health and Hum Dev",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -2659,109 +2639,104 @@
      "name": "005",
      "url": "https://map.psu.edu/?id=1134#!m/11341365",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "101",
      "url": "https://map.psu.edu/?id=1134#!m/11341366",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "17:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "254",
      "url": "https://map.psu.edu/?id=1134#!m/11341367",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": [
-       [
-        "16:00",
-        "17:00"
-       ]
-      ]
+      "tue": []
      }
     },
     {
      "name": "256",
      "url": "https://map.psu.edu/?id=1134#!m/11341368",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "350",
      "url": "https://map.psu.edu/?id=1134#!m/11341369",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "353",
      "url": "https://map.psu.edu/?id=1134#!m/11341370",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "355",
      "url": "https://map.psu.edu/?id=1134#!m/11341371",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "359",
      "url": "https://map.psu.edu/?id=1134#!m/11341372",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -2770,7 +2745,7 @@
    "id": "henderson-bldg",
    "name": "Henderson Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -2780,52 +2755,52 @@
      "name": "001",
      "url": "https://map.psu.edu/?id=1134#!m/11341361",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "014",
      "url": "https://map.psu.edu/?id=1134#!m/11341362",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "108",
      "url": "https://map.psu.edu/?id=1134#!m/11341363",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "117",
      "url": "https://map.psu.edu/?id=1134#!m/11341364",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -2834,7 +2809,7 @@
    "id": "hosler-building",
    "name": "Hosler Building",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -2844,39 +2819,39 @@
      "name": "026",
      "url": "https://map.psu.edu/?id=1134#!m/11341315",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "218",
      "url": "https://map.psu.edu/?id=1134#!m/11341316",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "218A",
      "url": "https://map.psu.edu/?id=1134#!m/11341317",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -2885,22 +2860,17 @@
    "id": "hub",
    "name": "HUB",
    "hours": {
-    "mon": null
+    "tue": null
    },
    "rooms": [
     {
      "name": "117 John Bill Freeman Auditorium",
      "url": "https://map.psu.edu/?id=1134#!m/11341004",
      "hours": {
-      "mon": null
+      "tue": null
      },
      "busy": {
-      "mon": [
-       [
-        "08:30",
-        "12:00"
-       ]
-      ]
+      "tue": []
      }
     }
    ]
@@ -2909,7 +2879,7 @@
    "id": "huck-life-sciences-bldg",
    "name": "Huck Life Sciences Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -2919,169 +2889,169 @@
      "name": "004",
      "url": "https://map.psu.edu/?id=1134#!m/11341119",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "005",
      "url": "https://map.psu.edu/?id=1134#!m/11341120",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "006",
      "url": "https://map.psu.edu/?id=1134#!m/11341121",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "007",
      "url": "https://map.psu.edu/?id=1134#!m/11341122",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "008",
      "url": "https://map.psu.edu/?id=1134#!m/11341123",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "009",
      "url": "https://map.psu.edu/?id=1134#!m/11341124",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "010",
      "url": "https://map.psu.edu/?id=1134#!m/11341125",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "011",
      "url": "https://map.psu.edu/?id=1134#!m/11341126",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "012",
      "url": "https://map.psu.edu/?id=1134#!m/11341127",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "013",
      "url": "https://map.psu.edu/?id=1134#!m/11341128",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "014",
      "url": "https://map.psu.edu/?id=1134#!m/11341129",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "100",
      "url": "https://map.psu.edu/?id=1134#!m/11341130",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "301D",
      "url": "https://map.psu.edu/?id=1134#!m/11341131",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -3090,7 +3060,7 @@
    "id": "keller-bldg",
    "name": "Keller Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -3100,104 +3070,104 @@
      "name": "104",
      "url": "https://map.psu.edu/?id=1134#!m/11341079",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "112",
      "url": "https://map.psu.edu/?id=1134#!m/11341080",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "113",
      "url": "https://map.psu.edu/?id=1134#!m/11341081",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "114",
      "url": "https://map.psu.edu/?id=1134#!m/11341082",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "115",
      "url": "https://map.psu.edu/?id=1134#!m/11341083",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "201 Executive Education Classroom",
      "url": "https://map.psu.edu/?id=1134#!m/11341084",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "19:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "210",
      "url": "https://map.psu.edu/?id=1134#!m/11341085",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "211",
      "url": "https://map.psu.edu/?id=1134#!m/11341086",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -3206,7 +3176,7 @@
    "id": "kern-grad-bldg",
    "name": "Kern Grad Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -3216,13 +3186,13 @@
      "name": "112",
      "url": "https://map.psu.edu/?id=1134#!m/11341311",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -3231,7 +3201,7 @@
    "id": "leonhard-bldg",
    "name": "Leonhard Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -3241,65 +3211,65 @@
      "name": "101",
      "url": "https://map.psu.edu/?id=1134#!m/11341276",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "102",
      "url": "https://map.psu.edu/?id=1134#!m/11341277",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "103",
      "url": "https://map.psu.edu/?id=1134#!m/11341278",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "202",
      "url": "https://map.psu.edu/?id=1134#!m/11341279",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "203",
      "url": "https://map.psu.edu/?id=1134#!m/11341280",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -3308,7 +3278,7 @@
    "id": "mateer-bldg",
    "name": "Mateer Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -3318,52 +3288,52 @@
      "name": "011",
      "url": "https://map.psu.edu/?id=1134#!m/11341382",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "110",
      "url": "https://map.psu.edu/?id=1134#!m/11341383",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "117",
      "url": "https://map.psu.edu/?id=1134#!m/11341384",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "118",
      "url": "https://map.psu.edu/?id=1134#!m/11341385",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -3372,17 +3342,17 @@
    "id": "mcallister-bldg",
    "name": "McAllister Bldg",
    "hours": {
-    "mon": null
+    "tue": null
    },
    "rooms": [
     {
      "name": "114",
      "url": "https://map.psu.edu/?id=1134#!m/11341113",
      "hours": {
-      "mon": null
+      "tue": null
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -3391,7 +3361,7 @@
    "id": "moore-building",
    "name": "Moore Building",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "18:00"
     ]
@@ -3401,26 +3371,26 @@
      "name": "120",
      "url": "https://map.psu.edu/?id=1134#!m/11341357",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "127",
      "url": "https://map.psu.edu/?id=1134#!m/11341358",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -3429,7 +3399,7 @@
    "id": "mueller-lab",
    "name": "Mueller Lab",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -3439,13 +3409,13 @@
      "name": "008",
      "url": "https://map.psu.edu/?id=1134#!m/11341307",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -3454,7 +3424,7 @@
    "id": "music-i",
    "name": "Music I",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -3464,39 +3434,39 @@
      "name": "100",
      "url": "https://map.psu.edu/?id=1134#!m/11341399",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "115",
      "url": "https://map.psu.edu/?id=1134#!m/11341400",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "117",
      "url": "https://map.psu.edu/?id=1134#!m/11341401",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -3505,7 +3475,7 @@
    "id": "nursing-sciences-bldg",
    "name": "Nursing Sciences Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -3515,78 +3485,78 @@
      "name": "149",
      "url": "https://map.psu.edu/?id=1134#!m/11341373",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "316",
      "url": "https://map.psu.edu/?id=1134#!m/11341374",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "317",
      "url": "https://map.psu.edu/?id=1134#!m/11341375",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "319",
      "url": "https://map.psu.edu/?id=1134#!m/11341376",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "322",
      "url": "https://map.psu.edu/?id=1134#!m/11341377",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "323",
      "url": "https://map.psu.edu/?id=1134#!m/11341378",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -3595,7 +3565,7 @@
    "id": "osmond-lab",
    "name": "Osmond Lab",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -3605,195 +3575,195 @@
      "name": "101",
      "url": "https://map.psu.edu/?id=1134#!m/11341281",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "103",
      "url": "https://map.psu.edu/?id=1134#!m/11341282",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "104",
      "url": "https://map.psu.edu/?id=1134#!m/11341283",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "105",
      "url": "https://map.psu.edu/?id=1134#!m/11341284",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "106",
      "url": "https://map.psu.edu/?id=1134#!m/11341285",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "109",
      "url": "https://map.psu.edu/?id=1134#!m/11341286",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "110",
      "url": "https://map.psu.edu/?id=1134#!m/11341287",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "112",
      "url": "https://map.psu.edu/?id=1134#!m/11341288",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "113",
      "url": "https://map.psu.edu/?id=1134#!m/11341289",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "117",
      "url": "https://map.psu.edu/?id=1134#!m/11341290",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "119",
      "url": "https://map.psu.edu/?id=1134#!m/11341291",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "201",
      "url": "https://map.psu.edu/?id=1134#!m/11341292",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "202",
      "url": "https://map.psu.edu/?id=1134#!m/11341293",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "207",
      "url": "https://map.psu.edu/?id=1134#!m/11341294",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "216",
      "url": "https://map.psu.edu/?id=1134#!m/11341295",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -3802,7 +3772,7 @@
    "id": "paterno-library",
    "name": "Paterno Library",
    "hours": {
-    "mon": [
+    "tue": [
      "07:45",
      "23:59"
     ]
@@ -3812,13 +3782,13 @@
      "name": "E302",
      "url": "https://map.psu.edu/?id=1134#!m/11341003",
      "hours": {
-      "mon": [
+      "tue": [
        "07:45",
        "23:59"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -3827,7 +3797,7 @@
    "id": "pattee-library",
    "name": "Pattee Library",
    "hours": {
-    "mon": [
+    "tue": [
      "07:45",
      "23:59"
     ]
@@ -3837,26 +3807,26 @@
      "name": "W013",
      "url": "https://map.psu.edu/?id=1134#!m/11341001",
      "hours": {
-      "mon": [
+      "tue": [
        "07:45",
        "23:59"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "W315",
      "url": "https://map.psu.edu/?id=1134#!m/11341002",
      "hours": {
-      "mon": [
+      "tue": [
        "07:45",
        "23:59"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -3865,7 +3835,7 @@
    "id": "patterson-bldg",
    "name": "Patterson Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -3875,13 +3845,13 @@
      "name": "304",
      "url": "https://map.psu.edu/?id=1134#!m/11341221",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -3890,7 +3860,7 @@
    "id": "pollock-bldg",
    "name": "Pollock Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -3900,13 +3870,13 @@
      "name": "202",
      "url": "https://map.psu.edu/?id=1134#!m/11341005",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -3915,7 +3885,7 @@
    "id": "pond-lab",
    "name": "Pond Lab",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "18:00"
     ]
@@ -3925,26 +3895,26 @@
      "name": "122",
      "url": "https://map.psu.edu/?id=1134#!m/11341302",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "123",
      "url": "https://map.psu.edu/?id=1134#!m/11341303",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -3953,7 +3923,7 @@
    "id": "rackley-building",
    "name": "Rackley Building",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -3963,78 +3933,78 @@
      "name": "103",
      "url": "https://map.psu.edu/?id=1134#!m/11341351",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "104",
      "url": "https://map.psu.edu/?id=1134#!m/11341352",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "105",
      "url": "https://map.psu.edu/?id=1134#!m/11341353",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "107",
      "url": "https://map.psu.edu/?id=1134#!m/11341354",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "303",
      "url": "https://map.psu.edu/?id=1134#!m/11341355",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "17:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "403",
      "url": "https://map.psu.edu/?id=1134#!m/11341356",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "17:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -4043,7 +4013,7 @@
    "id": "reber-building",
    "name": "Reber Building",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -4053,13 +4023,13 @@
      "name": "135",
      "url": "https://map.psu.edu/?id=1134#!m/11341246",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -4068,7 +4038,7 @@
    "id": "sackett-bldg",
    "name": "Sackett Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -4078,156 +4048,156 @@
      "name": "002",
      "url": "https://map.psu.edu/?id=1134#!m/11341224",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "005",
      "url": "https://map.psu.edu/?id=1134#!m/11341225",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "006",
      "url": "https://map.psu.edu/?id=1134#!m/11341226",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "007",
      "url": "https://map.psu.edu/?id=1134#!m/11341227",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "012",
      "url": "https://map.psu.edu/?id=1134#!m/11341228",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "101",
      "url": "https://map.psu.edu/?id=1134#!m/11341229",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "102",
      "url": "https://map.psu.edu/?id=1134#!m/11341230",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "104",
      "url": "https://map.psu.edu/?id=1134#!m/11341231",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "105",
      "url": "https://map.psu.edu/?id=1134#!m/11341232",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "106",
      "url": "https://map.psu.edu/?id=1134#!m/11341233",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "108",
      "url": "https://map.psu.edu/?id=1134#!m/11341234",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "109",
      "url": "https://map.psu.edu/?id=1134#!m/11341235",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -4236,7 +4206,7 @@
    "id": "sparks-bldg",
    "name": "Sparks Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -4246,91 +4216,91 @@
      "name": "001",
      "url": "https://map.psu.edu/?id=1134#!m/11341386",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "002",
      "url": "https://map.psu.edu/?id=1134#!m/11341387",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "006",
      "url": "https://map.psu.edu/?id=1134#!m/11341388",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "009",
      "url": "https://map.psu.edu/?id=1134#!m/11341389",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "010",
      "url": "https://map.psu.edu/?id=1134#!m/11341390",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "121",
      "url": "https://map.psu.edu/?id=1134#!m/11341391",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "309",
      "url": "https://map.psu.edu/?id=1134#!m/11341392",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -4339,17 +4309,17 @@
    "id": "steam-services-bldg",
    "name": "Steam Services Bldg",
    "hours": {
-    "mon": null
+    "tue": null
    },
    "rooms": [
     {
      "name": "212",
      "url": "https://map.psu.edu/?id=1134#!m/11341177",
      "hours": {
-      "mon": null
+      "tue": null
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -4358,7 +4328,7 @@
    "id": "steidle-building",
    "name": "Steidle Building",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -4368,13 +4338,13 @@
      "name": "114",
      "url": "https://map.psu.edu/?id=1134#!m/11341314",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -4383,7 +4353,7 @@
    "id": "stuckeman-family-building",
    "name": "Stuckeman Family Building",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -4393,26 +4363,26 @@
      "name": "143",
      "url": "https://map.psu.edu/?id=1134#!m/11341406",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "144",
      "url": "https://map.psu.edu/?id=1134#!m/11341407",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -4421,7 +4391,7 @@
    "id": "susan-welch-liberal-arts-bldg",
    "name": "Susan Welch Liberal Arts Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -4431,39 +4401,39 @@
      "name": "114",
      "url": "https://map.psu.edu/?id=1134#!m/11341393",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "115",
      "url": "https://map.psu.edu/?id=1134#!m/11341394",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "117",
      "url": "https://map.psu.edu/?id=1134#!m/11341395",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -4472,7 +4442,7 @@
    "id": "theatre-bldg",
    "name": "Theatre Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "18:00"
     ]
@@ -4482,26 +4452,26 @@
      "name": "230",
      "url": "https://map.psu.edu/?id=1134#!m/11341397",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "234",
      "url": "https://map.psu.edu/?id=1134#!m/11341398",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -4510,7 +4480,7 @@
    "id": "thomas-bldg",
    "name": "Thomas Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -4520,387 +4490,377 @@
      "name": "100",
      "url": "https://map.psu.edu/?id=1134#!m/11341138",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "101",
      "url": "https://map.psu.edu/?id=1134#!m/11341139",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "102",
      "url": "https://map.psu.edu/?id=1134#!m/11341140",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "104",
      "url": "https://map.psu.edu/?id=1134#!m/11341141",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "110",
      "url": "https://map.psu.edu/?id=1134#!m/11341142",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "111",
      "url": "https://map.psu.edu/?id=1134#!m/11341143",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": [
-       [
-        "18:00",
-        "20:00"
-       ]
-      ]
+      "tue": []
      }
     },
     {
      "name": "112",
      "url": "https://map.psu.edu/?id=1134#!m/11341144",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "113",
      "url": "https://map.psu.edu/?id=1134#!m/11341145",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "117",
      "url": "https://map.psu.edu/?id=1134#!m/11341146",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": [
-       [
-        "18:30",
-        "19:30"
-       ]
-      ]
+      "tue": []
      }
     },
     {
      "name": "118",
      "url": "https://map.psu.edu/?id=1134#!m/11341147",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "119",
      "url": "https://map.psu.edu/?id=1134#!m/11341148",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "120",
      "url": "https://map.psu.edu/?id=1134#!m/11341149",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "121",
      "url": "https://map.psu.edu/?id=1134#!m/11341150",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "122",
      "url": "https://map.psu.edu/?id=1134#!m/11341151",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "124",
      "url": "https://map.psu.edu/?id=1134#!m/11341152",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "125",
      "url": "https://map.psu.edu/?id=1134#!m/11341153",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "201",
      "url": "https://map.psu.edu/?id=1134#!m/11341154",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "207",
      "url": "https://map.psu.edu/?id=1134#!m/11341155",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "208",
      "url": "https://map.psu.edu/?id=1134#!m/11341156",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "209",
      "url": "https://map.psu.edu/?id=1134#!m/11341157",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "210",
      "url": "https://map.psu.edu/?id=1134#!m/11341158",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "215",
      "url": "https://map.psu.edu/?id=1134#!m/11341159",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "216",
      "url": "https://map.psu.edu/?id=1134#!m/11341160",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "217",
      "url": "https://map.psu.edu/?id=1134#!m/11341161",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "218",
      "url": "https://map.psu.edu/?id=1134#!m/11341162",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "219",
      "url": "https://map.psu.edu/?id=1134#!m/11341163",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "220",
      "url": "https://map.psu.edu/?id=1134#!m/11341164",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "222",
      "url": "https://map.psu.edu/?id=1134#!m/11341165",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "223",
      "url": "https://map.psu.edu/?id=1134#!m/11341166",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -4909,7 +4869,7 @@
    "id": "tyson-bldg",
    "name": "Tyson Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "18:00"
     ]
@@ -4919,39 +4879,39 @@
      "name": "015",
      "url": "https://map.psu.edu/?id=1134#!m/11341197",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "108",
      "url": "https://map.psu.edu/?id=1134#!m/11341198",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "111",
      "url": "https://map.psu.edu/?id=1134#!m/11341199",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "18:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -4960,7 +4920,7 @@
    "id": "wagner-bldg",
    "name": "Wagner Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -4970,195 +4930,195 @@
      "name": "101",
      "url": "https://map.psu.edu/?id=1134#!m/11341064",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "105",
      "url": "https://map.psu.edu/?id=1134#!m/11341065",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "115",
      "url": "https://map.psu.edu/?id=1134#!m/11341066",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "115A",
      "url": "https://map.psu.edu/?id=1134#!m/11341067",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "116",
      "url": "https://map.psu.edu/?id=1134#!m/11341068",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "118",
      "url": "https://map.psu.edu/?id=1134#!m/11341069",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "201",
      "url": "https://map.psu.edu/?id=1134#!m/11341070",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "206",
      "url": "https://map.psu.edu/?id=1134#!m/11341071",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "214",
      "url": "https://map.psu.edu/?id=1134#!m/11341072",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "303",
      "url": "https://map.psu.edu/?id=1134#!m/11341073",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "304",
      "url": "https://map.psu.edu/?id=1134#!m/11341074",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "305",
      "url": "https://map.psu.edu/?id=1134#!m/11341075",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "316",
      "url": "https://map.psu.edu/?id=1134#!m/11341076",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "317",
      "url": "https://map.psu.edu/?id=1134#!m/11341077",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "320",
      "url": "https://map.psu.edu/?id=1134#!m/11341078",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -5167,7 +5127,7 @@
    "id": "walker-building",
    "name": "Walker Building",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -5177,143 +5137,143 @@
      "name": "003",
      "url": "https://map.psu.edu/?id=1134#!m/11341325",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "004",
      "url": "https://map.psu.edu/?id=1134#!m/11341326",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "009",
      "url": "https://map.psu.edu/?id=1134#!m/11341327",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "012",
      "url": "https://map.psu.edu/?id=1134#!m/11341328",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "101",
      "url": "https://map.psu.edu/?id=1134#!m/11341329",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "103",
      "url": "https://map.psu.edu/?id=1134#!m/11341330",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "105",
      "url": "https://map.psu.edu/?id=1134#!m/11341331",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "109",
      "url": "https://map.psu.edu/?id=1134#!m/11341332",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "110",
      "url": "https://map.psu.edu/?id=1134#!m/11341333",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "112",
      "url": "https://map.psu.edu/?id=1134#!m/11341334",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "124",
      "url": "https://map.psu.edu/?id=1134#!m/11341335",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -5322,7 +5282,7 @@
    "id": "waring-hall",
    "name": "Waring Hall",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -5332,31 +5292,26 @@
      "name": "108",
      "url": "https://map.psu.edu/?id=1134#!m/11341222",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "129",
      "url": "https://map.psu.edu/?id=1134#!m/11341223",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": [
-       [
-        "07:30",
-        "09:30"
-       ]
-      ]
+      "tue": []
      }
     }
    ]
@@ -5365,7 +5320,7 @@
    "id": "wartik-lab",
    "name": "Wartik Lab",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -5375,78 +5330,78 @@
      "name": "105",
      "url": "https://map.psu.edu/?id=1134#!m/11341296",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "106",
      "url": "https://map.psu.edu/?id=1134#!m/11341297",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "107",
      "url": "https://map.psu.edu/?id=1134#!m/11341298",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "108",
      "url": "https://map.psu.edu/?id=1134#!m/11341299",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "110",
      "url": "https://map.psu.edu/?id=1134#!m/11341300",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "111",
      "url": "https://map.psu.edu/?id=1134#!m/11341301",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -5455,7 +5410,7 @@
    "id": "westgate-bldg",
    "name": "Westgate Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -5465,83 +5420,78 @@
      "name": "E201",
      "url": "https://map.psu.edu/?id=1134#!m/11341132",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "E205",
      "url": "https://map.psu.edu/?id=1134#!m/11341133",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "E206",
      "url": "https://map.psu.edu/?id=1134#!m/11341134",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": [
-       [
-        "11:30",
-        "13:30"
-       ]
-      ]
+      "tue": []
      }
     },
     {
      "name": "E210",
      "url": "https://map.psu.edu/?id=1134#!m/11341135",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "W201",
      "url": "https://map.psu.edu/?id=1134#!m/11341136",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "W219",
      "url": "https://map.psu.edu/?id=1134#!m/11341137",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
@@ -5550,7 +5500,7 @@
    "id": "willard-bldg",
    "name": "Willard Bldg",
    "hours": {
-    "mon": [
+    "tue": [
      "07:00",
      "23:00"
     ]
@@ -5560,507 +5510,507 @@
      "name": "060",
      "url": "https://map.psu.edu/?id=1134#!m/11341006",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "062",
      "url": "https://map.psu.edu/?id=1134#!m/11341007",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "064",
      "url": "https://map.psu.edu/?id=1134#!m/11341008",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "067",
      "url": "https://map.psu.edu/?id=1134#!m/11341009",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "069",
      "url": "https://map.psu.edu/?id=1134#!m/11341010",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "071",
      "url": "https://map.psu.edu/?id=1134#!m/11341011",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "073",
      "url": "https://map.psu.edu/?id=1134#!m/11341012",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "075",
      "url": "https://map.psu.edu/?id=1134#!m/11341013",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "151",
      "url": "https://map.psu.edu/?id=1134#!m/11341014",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "158",
      "url": "https://map.psu.edu/?id=1134#!m/11341015",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "160",
      "url": "https://map.psu.edu/?id=1134#!m/11341016",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "162",
      "url": "https://map.psu.edu/?id=1134#!m/11341017",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "165",
      "url": "https://map.psu.edu/?id=1134#!m/11341018",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "167",
      "url": "https://map.psu.edu/?id=1134#!m/11341019",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "169",
      "url": "https://map.psu.edu/?id=1134#!m/11341020",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "171",
      "url": "https://map.psu.edu/?id=1134#!m/11341021",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "173",
      "url": "https://map.psu.edu/?id=1134#!m/11341022",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "174",
      "url": "https://map.psu.edu/?id=1134#!m/11341023",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "251",
      "url": "https://map.psu.edu/?id=1134#!m/11341024",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "258",
      "url": "https://map.psu.edu/?id=1134#!m/11341025",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "260",
      "url": "https://map.psu.edu/?id=1134#!m/11341026",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "262",
      "url": "https://map.psu.edu/?id=1134#!m/11341027",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "265",
      "url": "https://map.psu.edu/?id=1134#!m/11341028",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "267",
      "url": "https://map.psu.edu/?id=1134#!m/11341029",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "268",
      "url": "https://map.psu.edu/?id=1134#!m/11341030",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "269",
      "url": "https://map.psu.edu/?id=1134#!m/11341031",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "270",
      "url": "https://map.psu.edu/?id=1134#!m/11341032",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "271",
      "url": "https://map.psu.edu/?id=1134#!m/11341033",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "273",
      "url": "https://map.psu.edu/?id=1134#!m/11341034",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "351",
      "url": "https://map.psu.edu/?id=1134#!m/11341035",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "358",
      "url": "https://map.psu.edu/?id=1134#!m/11341036",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "360",
      "url": "https://map.psu.edu/?id=1134#!m/11341037",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "362",
      "url": "https://map.psu.edu/?id=1134#!m/11341038",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "365",
      "url": "https://map.psu.edu/?id=1134#!m/11341039",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "367",
      "url": "https://map.psu.edu/?id=1134#!m/11341040",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "369",
      "url": "https://map.psu.edu/?id=1134#!m/11341041",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "370",
      "url": "https://map.psu.edu/?id=1134#!m/11341042",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "371",
      "url": "https://map.psu.edu/?id=1134#!m/11341043",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     },
     {
      "name": "373",
      "url": "https://map.psu.edu/?id=1134#!m/11341044",
      "hours": {
-      "mon": [
+      "tue": [
        "07:00",
        "23:00"
       ]
      },
      "busy": {
-      "mon": []
+      "tue": []
      }
     }
    ]
